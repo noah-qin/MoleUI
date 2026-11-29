@@ -44,7 +44,7 @@ Native macOS GUI for [Mole](https://github.com/tw93/Mole). Built with SwiftUI, w
 
 ## Installation
 
-Download the latest DMG from [GitHub Releases](https://github.com/imnotnoahhh/MoleUI/releases), open it, and drag Mole UI into Applications.
+Download the latest DMG from [GitHub Releases](https://github.com/noah-qin/MoleUI/releases), open it, and drag Mole UI into Applications.
 
 Mole CLI is bundled inside the app, no additional installation required.
 
@@ -59,7 +59,7 @@ Mole CLI is bundled inside the app, no additional installation required.
 brew install just
 
 # Clone repository
-git clone https://github.com/imnotnoahhh/MoleUI.git
+git clone https://github.com/noah-qin/MoleUI.git
 cd MoleUI
 
 # Build
@@ -180,7 +180,7 @@ MoleUI/
 
 **Full Disk Access needed:** For comprehensive disk analysis without repeated permission prompts, enable Full Disk Access in System Settings → Privacy & Security → Full Disk Access. Mole UI can guide you there from the Settings tab.
 
-For more issues, check [GitHub Issues](https://github.com/imnotnoahhh/MoleUI/issues).
+For more issues, check [GitHub Issues](https://github.com/noah-qin/MoleUI/issues).
 
 ## License
 
